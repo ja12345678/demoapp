@@ -1,0 +1,32 @@
+{% extends 'base.html.twig' %}
+
+{% block body %}
+
+<h1>Produkt</h1>
+
+<table>
+<tbody>
+
+<tr>
+<th>Nazwa</th>
+<td>{{ product.imie }}</td>
+</tr>
+
+<tr>
+<th>Opis</th>
+<td>{{ product.opis }}</td>
+</tr>
+
+
+<tr>
+<th>Rozmiar</th>
+<td>{{ product.rozmiar }}</td>
+</tr>
+
+</tbody>
+</table>
+
+<a href="{{ path('product_edit', {'id': product.id}) }}">Edytuj</a>
+<a href="{{ path('product_delete', {'id': product.id}) }}">Usuń</a>
+
+{% endblock %}

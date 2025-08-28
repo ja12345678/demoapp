@@ -1,0 +1,15 @@
+{% extends 'base.html.twig' %}
+{% block body %}
+
+<h1>Usuń Produkt</h1>
+
+<p>Czy jestes pewny?</p>
+
+<form method="post">
+
+<button>Tak</button>
+
+<a href="{{ path('product_show', {'id': id}) }}">Nie</a>
+
+</form>
+{% endblock %}

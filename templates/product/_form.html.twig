@@ -1,0 +1,11 @@
+{{ form_start(form, {'attr': {'novalidate': 'novalidate'}}) }}
+
+    {{ form_row(form.imie) }}
+
+        {{ form_row(form.opis) }}
+
+            {{ form_row(form.rozmiar) }}
+
+                {{ form_row(form.save, {'label': 'Save'}) }}
+
+{{ form_end(form) }}

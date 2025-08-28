@@ -1,0 +1,34 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello ProductController!{% endblock %}
+
+{% block body %}
+
+<h1>Produkty</h1>
+
+<a href="{{ path('product_new') }}">Nowy produkt</a>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Size</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for product in products %}
+        <tr>
+       
+        <td><a href="{{ path('product_show', {'id': product.id}) }}">
+        {{ product.imie }}
+        </a>
+        </td>
+        <td>{{ product.opis }}</td>
+        <td>{{ product.rozmiar }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{% endblock %}
